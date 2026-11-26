@@ -3,7 +3,7 @@ This repository contains my implementations and notes for the [**freeCodeCamp Ma
 
 ## Certification Overview
 
-- **Program:** freeCodeCamp — Machine Learning with Python Certification
+- **Program:** freeCodeCamp - Machine Learning with Python Certification
 - **Core Focus:** Neural networks (deep, recurrent, and convolutional architectures), TensorFlow, natural language processing, reinforcement learning, and applied
 
 ---
